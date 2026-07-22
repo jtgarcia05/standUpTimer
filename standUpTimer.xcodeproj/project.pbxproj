@@ -6,13 +6,30 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		497FE6142FFC38200043CC3E /* KeyboardShortcuts in Frameworks */ = {isa = PBXBuildFile; productRef = 497FE6132FFC38200043CC3E /* KeyboardShortcuts */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		4922BEF32FF2D381002C8A6C /* standUpTimer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = standUpTimer.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		4922BF052FF2D5AF002C8A6C /* Exceptions for "standUpTimer" folder in "standUpTimer" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 4922BEF22FF2D381002C8A6C /* standUpTimer */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		4922BEF52FF2D381002C8A6C /* standUpTimer */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				4922BF052FF2D5AF002C8A6C /* Exceptions for "standUpTimer" folder in "standUpTimer" target */,
+			);
 			path = standUpTimer;
 			sourceTree = "<group>";
 		};
@@ -23,6 +40,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				497FE6142FFC38200043CC3E /* KeyboardShortcuts in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +83,7 @@
 			);
 			name = standUpTimer;
 			packageProductDependencies = (
+				497FE6132FFC38200043CC3E /* KeyboardShortcuts */,
 			);
 			productName = standUpTimer;
 			productReference = 4922BEF32FF2D381002C8A6C /* standUpTimer.app */;
@@ -94,6 +113,9 @@
 			);
 			mainGroup = 4922BEEA2FF2D381002C8A6C;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				497FE6122FFC38200043CC3E /* XCRemoteSwiftPackageReference "KeyboardShortcuts" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 4922BEF42FF2D381002C8A6C /* Products */;
 			projectDirPath = "";
@@ -259,6 +281,8 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = standUpTimer/Info.plist;
+				INFOPLIST_KEY_LSUIElement = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -291,6 +315,8 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = standUpTimer/Info.plist;
+				INFOPLIST_KEY_LSUIElement = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -331,6 +357,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		497FE6122FFC38200043CC3E /* XCRemoteSwiftPackageReference "KeyboardShortcuts" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/sindresorhus/KeyboardShortcuts";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 3.0.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		497FE6132FFC38200043CC3E /* KeyboardShortcuts */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 497FE6122FFC38200043CC3E /* XCRemoteSwiftPackageReference "KeyboardShortcuts" */;
+			productName = KeyboardShortcuts;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 4922BEEB2FF2D381002C8A6C /* Project object */;
 }
